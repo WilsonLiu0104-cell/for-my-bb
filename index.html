@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>给小宝的闯关游戏 ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <audio id="bgm" autoplay loop>
+        <source src="music/bgm.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container" id="game-area">
+        <div id="quiz-section">
+            <img src="images/cover.jpg" alt="头像" class="avatar">
+            <h2 id="question-title">关卡 1</h2>
+            <p id="question-text">加载中...</p>
+            <input type="text" id="answer-input" placeholder="输入答案...">
+            <br>
+            <button onclick="checkAnswer()">提交答案</button>
+            <p id="feedback" style="margin-top: 15px; font-weight: bold; min-height: 1.2em;"></p>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
